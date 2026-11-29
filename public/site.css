@@ -249,3 +249,9 @@ body{text-transform:uppercase;letter-spacing:.12em}
 .ihsa-home{grid-template-columns:repeat(4,1fr)}.ihsa-home .pol img{aspect-ratio:1/1;object-position:50% 50%}
 @media(max-width:800px){.ihsa-home{grid-template-columns:repeat(2,1fr)}}
 .ihsa-home .pol:nth-child(n) img{object-position:50% 50%}
+/* polo photos */
+.polo-pols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2.4vw,28px);margin-top:30px}
+.polo-pols .pol{padding:8px 8px 26px;transform:rotate(var(--r))}
+.polo-pols .pol img{aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.polo-pols .pol:nth-child(6) img{object-position:46% 50%}
+@media(max-width:700px){.polo-pols{grid-template-columns:repeat(2,1fr)}}
