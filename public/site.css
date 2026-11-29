@@ -246,3 +246,6 @@ body{text-transform:uppercase;letter-spacing:.12em}
 .wk-col{background:linear-gradient(#eee 1px,transparent 1px) 0 0/100% 56px}
 .ev.short{flex-direction:row;gap:6px;align-items:center;padding-top:1px;padding-bottom:1px}.ev.short span{display:none}
 .ev-metime{background:#f4e9d8;color:#7a5a2c}
+.ihsa-home{grid-template-columns:repeat(4,1fr)}.ihsa-home .pol img{aspect-ratio:1/1;object-position:50% 50%}
+@media(max-width:800px){.ihsa-home{grid-template-columns:repeat(2,1fr)}}
+.ihsa-home .pol:nth-child(n) img{object-position:50% 50%}
