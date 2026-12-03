@@ -15,3 +15,5 @@ All photos are from [Unsplash](https://unsplash.com) under the [Unsplash License
 | product-saipiens.jpg | Teddy GR | https://unsplash.com/photos/a-computer-monitor-sitting-on-top-of-a-white-desk-gVpXbCGG6jI |
 | product-bookclubb.jpg | α Oinam | https://unsplash.com/photos/a-stack-of-books-sitting-on-top-of-each-other-kD3aklqvmnQ |
 | product-reellife.jpg | idec | https://unsplash.com/photos/empty-modern-cinema-hall-with-large-screen-and-seats-IFOmcCYRwYI |
+
+`research-context.jpg` is an original graphic made for this site (stacked records fading out), not an Unsplash photo.
